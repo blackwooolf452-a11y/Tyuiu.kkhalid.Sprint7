@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/Task0/">
+    <Project Path="Tyuiu.kkhalid.Sprint7.Task0.V9.Lib/Tyuiu.kkhalid.Sprint7.Task0.V9.Lib.csproj" Id="dc65b8b2-c1d5-4635-9da9-0a33c2f71997" />
+    <Project Path="Tyuiu.kkhalid.Sprint7.Task0.V9/Tyuiu.kkhalid.Sprint7.Task0.V9.csproj" Id="cae092cf-c86b-45cb-828d-d470b2e81e56" />
+  </Folder>
+  <Project Path="Tyuiu.kkhalid.Sprint7.Task0.V9.Test/Tyuiu.kkhalid.Sprint7.Task0.V9.Test.csproj" Id="ba0661d4-7af2-4e43-bb59-c72d6c5a14f8" />
+</Solution>
